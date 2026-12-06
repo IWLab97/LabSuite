@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# LabSuite (IWLab97)
+﻿# LabSuite (IWLab97)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-2dd4a8.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
@@ -78,6 +77,3 @@ If this helps your lab or consulting practice, sponsor the project:
 ## License
 
 MIT — see [LICENSE](LICENSE).
-=======
-# LabSuite
->>>>>>> 19a0fd7842e29a8383381dddce46fc3a13e40057
