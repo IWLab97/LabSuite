@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "iwlab97-suite"
+version = "0.1.0"
+description = "IWLab97 — laboratory metrology suite (ISO 10012 / ISO/IEC 17025) with Tauri UI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "SQLAlchemy>=2.0",
+    "fpdf2>=2.7",
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+iwlab97-sidecar = "sidecar.main:run"
+
+[tool.hatch.build.targets.wheel]
+packages = [
+    "packages/pycommon",
+    "packages/pymetro",
+    "packages/pycompetence",
+    "packages/pymethod",
+    "packages/pyqms",
+    "sidecar",
+]
+
+[tool.hatch.build.targets.wheel.sources]
+"packages" = ""
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["packages", "."]
